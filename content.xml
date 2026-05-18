@@ -1,0 +1,1533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260518223125SX59QF</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026051822312571F96K</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>ECOMENSAJEROS: NUESTRA GUÍA INTERACTIVA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>MARÍA JOSÉ CRUZ HERRERA.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>REALIZACIÓN DE NUESTRO PROYECTO: SdA:  ECOMOENSAJEROS &quot;NUESTRA GUÍA INTERACTIVA DE LOS ECOSISTEMAS ANDALUCES&quot;. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779136215285</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpbnrljf-ais2m2ddy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ECOMENSAJEROS: NUESTRA GUÍA INTERACTIVA DE CASTALA.</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ECOMENSAJEROS: NUESTRA GUÍA INTERACTIVA DE CASTALA.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ECOMENSAJEROS: NUESTRA GUÍA INTERACTIVA DE CASTALA.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljf-ais2m2ddy</odePageId>
+      <odeBlockId>block-1778793117345-0q9le9il7</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljf-ais2m2ddy</odePageId>
+          <odeBlockId>block-1778793117345-0q9le9il7</odeBlockId>
+          <odeIdeviceId>idevice-1778793117340-hu6uxthzj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 800px;"><img src="{{context_path}}/content/resources/parque-castala.jpg" width="800" height="600" alt="" />
+<figcaption class="figcaption"><span class="author">María José Cruz Herrera</span>. <span class="title"><em>paisajecastala</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778793117340-hu6uxthzj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 800px;\"><img src=\"{{context_path}}/content/resources/parque-castala.jpg\" width=\"800\" height=\"600\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">María José Cruz Herrera</span>. <span class=\"title\"><em>paisajecastala</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljh-56juy31sw</odePageId>
+  <odeParentPageId>page-mpbnrljf-ais2m2ddy</odeParentPageId>
+  <pageName>INICIO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljh-56juy31sw</odePageId>
+      <odeBlockId>block-1778793009387-ufi2jwyvz</odeBlockId>
+      <blockName>EXPLORANDO LA NATURALEZA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljh-56juy31sw</odePageId>
+          <odeBlockId>block-1778793009387-ufi2jwyvz</odeBlockId>
+          <odeIdeviceId>idevice-1778793009383-gmw2vdxhp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1280px;"><img src="{{context_path}}/content/resources/inicio-ecosistema.jpg" width="1280" height="731" alt="" />
+<figcaption class="figcaption"><span class="author">Juan Carlos Ramírez Hernández</span>. <span class="title"><em>inicioecosistemas</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p><br /></p>
+<p><span style="color: #e67e23;"><strong>Nuestra labor como ecomensajeros en Castala comienza aquí. En esta situación de aprendizaje, profundizaremos en el valor de los paisajes andaluces y la fragilidad de sus ecosistemas. El objetivo final es ambicioso pero vital: proyectar la creación de una reserva natural que garantice la conservación del entorno que tanto nos aporta.</strong></span></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778793009383-gmw2vdxhp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1280px;\"><img src=\"{{context_path}}/content/resources/inicio-ecosistema.jpg\" width=\"1280\" height=\"731\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Juan Carlos Ramírez Hernández</span>. <span class=\"title\"><em>inicioecosistemas</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p><br /></p>\n<p><span style=\"color: #e67e23;\"><strong>Nuestra labor como ecomensajeros en Castala comienza aquí. En esta situación de aprendizaje, profundizaremos en el valor de los paisajes andaluces y la fragilidad de sus ecosistemas. El objetivo final es ambicioso pero vital: proyectar la creación de una reserva natural que garantice la conservación del entorno que tanto nos aporta.</strong></span></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljh-h2p0n4fff</odePageId>
+  <odeParentPageId>page-mpbnrljf-ais2m2ddy</odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljh-h2p0n4fff</odePageId>
+      <odeBlockId>block-1778861675540-5mecebbtb</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljh-h2p0n4fff</odePageId>
+          <odeBlockId>block-1778861675540-5mecebbtb</odeBlockId>
+          <odeIdeviceId>idevice-1778861675534-ditektwnc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="150%" height="600" src="{{context_path}}/content/resources/criterios-tareas.pdf"></iframe></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778861675534-ditektwnc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"150%\" height=\"600\" src=\"{{context_path}}/content/resources/criterios-tareas.pdf\"></iframe></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljh-7yjstvi0l</odePageId>
+  <odeParentPageId>page-mpbnrljf-ais2m2ddy</odeParentPageId>
+  <pageName>JUSTIFICACIÓN</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>JUSTIFICACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>JUSTIFICACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljh-7yjstvi0l</odePageId>
+      <odeBlockId>block-1778782923929-gem1n60ui</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljh-7yjstvi0l</odePageId>
+          <odeBlockId>block-1778782923929-gem1n60ui</odeBlockId>
+          <odeIdeviceId>idevice-1778782923924-1bjn1u22l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #2dc26b;"><strong><span style="color: #169179;">La presente Situación de Aprendizaje</span></strong>, <span style="color: #f1c40f;">titulada Ecomensajeros: Nuestra guía interactiva de <strong><span style="color: #169179;">Castala</span></strong>, se centra en explorar y valorar el patrimonio natural y cultural de Berja. Un espacio único donde el agua, la vegetación de la Sierra de Gádor y la historia local se entrelazan. El alumnado investigará este ecosistema para crear una guía digital que promueva el respeto y la conservación de este pulmón de la comarca.</span></span></p>
+<p><span style="color: #f1c40f;">Este proyecto se justifica por la necesidad de arraigar el aprendizaje en la realidad local del alumnado, fomentando una conciencia ecológica activa, donde los niños y niñas pasan de disfrutar del parque como usuarios a convertirse en sus protectores y divulgadores, conectando el centro educativo con el desarrollo sostenible de Berja.</span></p>
+<p><span style="color: #f1c40f;"><strong><span style="color: #169179;">Etapa</span></strong>: Educación Primaria.</span><br /><span style="color: #f1c40f;"><span style="color: #169179;"><strong>Ciclo</strong></span>: 2º Ciclo.</span><br /><span style="color: #f1c40f;"><strong><span style="color: #169179;">Curso</span></strong>: 4º de Primaria.</span><br /><strong><span style="color: #169179;">TEMPORALIZACIÓN</span></strong><br /><span style="color: #f1c40f;">El proyecto se desarrollará durante 5 semanas, integrando las tareas de la guía didáctica:</span></p>
+<p><span style="color: #f1c40f;"><strong><span style="color: #169179;">Semana 1</span></strong>: Motivación y Activación (Presentación del reto "Ecomensajeros en Castala" e ideas previas).</span><br /><span style="color: #f1c40f;"><span style="color: #169179;"><strong>Semanas 2 y 3</strong></span>: Exploración y Estructuración (Investigación sobre las fuentes, los pinos centenarios y la fauna de la Sierra de Gádor).</span><br /><span style="color: #f1c40f;"><strong><span style="color: #169179;">Semana 4</span></strong>: Aplicación y Taller de Diseño (Creación de la infografía interactiva en Canva sobre Castala).</span><br /><span style="color: #f1c40f;"><strong><span style="color: #169179;">Semana 5</span></strong>: Conclusión, Evaluación y Difusión (Portfolio digital, visita al Parque de Castala y colocación del QR informativo).</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778782923924-1bjn1u22l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #2dc26b;\"><strong><span style=\"color: #169179;\">La presente Situación de Aprendizaje</span></strong>, <span style=\"color: #f1c40f;\">titulada Ecomensajeros: Nuestra guía interactiva de <strong><span style=\"color: #169179;\">Castala</span></strong>, se centra en explorar y valorar el patrimonio natural y cultural de Berja. Un espacio único donde el agua, la vegetación de la Sierra de Gádor y la historia local se entrelazan. El alumnado investigará este ecosistema para crear una guía digital que promueva el respeto y la conservación de este pulmón de la comarca.</span></span></p>\n<p><span style=\"color: #f1c40f;\">Este proyecto se justifica por la necesidad de arraigar el aprendizaje en la realidad local del alumnado, fomentando una conciencia ecológica activa, donde los niños y niñas pasan de disfrutar del parque como usuarios a convertirse en sus protectores y divulgadores, conectando el centro educativo con el desarrollo sostenible de Berja.</span></p>\n<p><span style=\"color: #f1c40f;\"><strong><span style=\"color: #169179;\">Etapa</span></strong>: Educación Primaria.</span><br /><span style=\"color: #f1c40f;\"><span style=\"color: #169179;\"><strong>Ciclo</strong></span>: 2º Ciclo.</span><br /><span style=\"color: #f1c40f;\"><strong><span style=\"color: #169179;\">Curso</span></strong>: 4º de Primaria.</span><br /><strong><span style=\"color: #169179;\">TEMPORALIZACIÓN</span></strong><br /><span style=\"color: #f1c40f;\">El proyecto se desarrollará durante 5 semanas, integrando las tareas de la guía didáctica:</span></p>\n<p><span style=\"color: #f1c40f;\"><strong><span style=\"color: #169179;\">Semana 1</span></strong>: Motivación y Activación (Presentación del reto \"Ecomensajeros en Castala\" e ideas previas).</span><br /><span style=\"color: #f1c40f;\"><span style=\"color: #169179;\"><strong>Semanas 2 y 3</strong></span>: Exploración y Estructuración (Investigación sobre las fuentes, los pinos centenarios y la fauna de la Sierra de Gádor).</span><br /><span style=\"color: #f1c40f;\"><strong><span style=\"color: #169179;\">Semana 4</span></strong>: Aplicación y Taller de Diseño (Creación de la infografía interactiva en Canva sobre Castala).</span><br /><span style=\"color: #f1c40f;\"><strong><span style=\"color: #169179;\">Semana 5</span></strong>: Conclusión, Evaluación y Difusión (Portfolio digital, visita al Parque de Castala y colocación del QR informativo).</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrlji-p05wh86op</odePageId>
+  <odeParentPageId>page-mpbnrljf-ais2m2ddy</odeParentPageId>
+  <pageName>CONTENIDO</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONTENIDO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>CONTENIDO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrlji-mqagxqpu1</odePageId>
+  <odeParentPageId>page-mpbnrlji-p05wh86op</odeParentPageId>
+  <pageName>PADLET</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PADLET</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PADLET</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrlji-mqagxqpu1</odePageId>
+      <odeBlockId>block-1778783906581-xj99zqt54</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrlji-mqagxqpu1</odePageId>
+          <odeBlockId>block-1778783906581-xj99zqt54</odeBlockId>
+          <odeIdeviceId>idevice-1778783906576-gh2m49wdl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/apyk5ixmudnpxqyv" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778783906576-gh2m49wdl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/apyk5ixmudnpxqyv\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrlji-po09hmqq9</odePageId>
+  <odeParentPageId>page-mpbnrlji-p05wh86op</odeParentPageId>
+  <pageName>SYMBALOO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SYMBALOO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SYMBALOO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrlji-po09hmqq9</odePageId>
+      <odeBlockId>block-1778784194353-qzeqqmyvq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrlji-po09hmqq9</odePageId>
+          <odeBlockId>block-1778784194353-qzeqqmyvq</odeBlockId>
+          <odeIdeviceId>idevice-1778784194350-zcq1vift2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="930px" height="620px" frameborder="0" noresize="noresize" src="https://www.symbaloo.com/embed/mi-webmix-k7wp"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778784194350-zcq1vift2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"930px\" height=\"620px\" frameborder=\"0\" noresize=\"noresize\" src=\"https://www.symbaloo.com/embed/mi-webmix-k7wp\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrlji-j760qejxw</odePageId>
+  <odeParentPageId>page-mpbnrljf-ais2m2ddy</odeParentPageId>
+  <pageName>SECUENCIA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SECUENCIA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SECUENCIA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljj-923e6bvl9</odePageId>
+  <odeParentPageId>page-mpbnrlji-j760qejxw</odeParentPageId>
+  <pageName>Actividades de motivación. Semana 1.</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de motivación. Semana 1.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de motivación. Semana 1.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljj-923e6bvl9</odePageId>
+      <odeBlockId>block-1778788164928-03npcgv8n</odeBlockId>
+      <blockName>¡Misión: Ecomensajeros en Casatala! 1 Sesión.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljj-923e6bvl9</odePageId>
+          <odeBlockId>block-1778788164928-03npcgv8n</odeBlockId>
+          <odeIdeviceId>idevice-1778788164925-blz06j3zf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><span style="color: #e67e23;">La actividad:  presentación del reto mediante una infografía en Canva. Los niños descubren que Castala necesita guardianes que cuenten sus secretos.</span></strong><br /><strong><span style="color: #e67e23;">Tarea: "Adivina qué hay en Castala". Mediante imágenes, identifican elementos del parque (la fuente del Oro, el mirador, los pinos)</span></strong></p>
+<p><iframe width="150%" height="600" src="{{context_path}}/content/resources/infografía-castala.pdf"></iframe></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778788164925-blz06j3zf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><span style=\"color: #e67e23;\">La actividad:  presentación del reto mediante una infografía en Canva. Los niños descubren que Castala necesita guardianes que cuenten sus secretos.</span></strong><br /><strong><span style=\"color: #e67e23;\">Tarea: \"Adivina qué hay en Castala\". Mediante imágenes, identifican elementos del parque (la fuente del Oro, el mirador, los pinos)</span></strong></p>\n<p><iframe width=\"150%\" height=\"600\" src=\"{{context_path}}/content/resources/infografía-castala.pdf\"></iframe></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljj-giettinjl</odePageId>
+  <odeParentPageId>page-mpbnrlji-j760qejxw</odeParentPageId>
+  <pageName>Actividades de exploración y activación. Semana 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de exploración y activación. Semana 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de exploración y activación. Semana 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljj-giettinjl</odePageId>
+      <odeBlockId>block-1778788428332-o38o4h63q</odeBlockId>
+      <blockName>Nuestros pensamientos vuelan sobre Castala. 1 Sesión.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljj-giettinjl</odePageId>
+          <odeBlockId>block-1778788428332-o38o4h63q</odeBlockId>
+          <odeIdeviceId>idevice-1778788428329-fo4keru60</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><span style="color: #e67e23;">Para empezar nuestra investigación, vamos a usar una rutina de pensamiento. Mira fijamente la imagen del Parque de Castala y completa estas tres columnas en tu cuaderno de Ecomensajero:</span></strong></p>
+<p><iframe width="150%" height="600" src="{{context_path}}/content/resources/rutina_pensamiento..pdf"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778788428329-fo4keru60","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><span style=\"color: #e67e23;\">Para empezar nuestra investigación, vamos a usar una rutina de pensamiento. Mira fijamente la imagen del Parque de Castala y completa estas tres columnas en tu cuaderno de Ecomensajero:</span></strong></p>\n<p><iframe width=\"150%\" height=\"600\" src=\"{{context_path}}/content/resources/rutina_pensamiento..pdf\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljj-ytxkrcrj4</odePageId>
+  <odeParentPageId>page-mpbnrlji-j760qejxw</odeParentPageId>
+  <pageName>Actividades de estructuración.  Semana 3.</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de estructuración.  Semana 3.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de estructuración.  Semana 3.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Actividades de estructuración.  Semana 3.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljj-ytxkrcrj4</odePageId>
+      <odeBlockId>block-1778788759933-i2jrdzyr7</odeBlockId>
+      <blockName>DETECTIVES DE FLORA Y FAUNA ALPUJARREÑA. 1 Sesión.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljj-ytxkrcrj4</odePageId>
+          <odeBlockId>block-1778788759933-i2jrdzyr7</odeBlockId>
+          <odeIdeviceId>idevice-1778788759930-cmyuc65vv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #e67e23;"><strong>Esta actividad se llevará a cabo mediante trabajo cooperativo. Unos grupos investigan la flora (pinos carrascos, encinas, romero) y otros la fauna (ardillas, águilas calzadas, lagartos ocelados).</strong></span><br /><span style="color: #e67e23;"><strong>Tarea: Rellenar la ficha de "Investigador Ecomensajero" con los datos encontrados para la futura infografía.</strong></span></p>
+<p><span style="color: #e67e23;"><strong><iframe width="150%" height="600" src="{{context_path}}/content/resources/diario-campo.pdf"></iframe></strong></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778788759930-cmyuc65vv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #e67e23;\"><strong>Esta actividad se llevará a cabo mediante trabajo cooperativo. Unos grupos investigan la flora (pinos carrascos, encinas, romero) y otros la fauna (ardillas, águilas calzadas, lagartos ocelados).</strong></span><br /><span style=\"color: #e67e23;\"><strong>Tarea: Rellenar la ficha de \"Investigador Ecomensajero\" con los datos encontrados para la futura infografía.</strong></span></p>\n<p><span style=\"color: #e67e23;\"><strong><iframe width=\"150%\" height=\"600\" src=\"{{context_path}}/content/resources/diario-campo.pdf\"></iframe></strong></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljj-3mrc04qki</odePageId>
+  <odeParentPageId>page-mpbnrlji-j760qejxw</odeParentPageId>
+  <pageName>Actividades de ampliación y diseño. Semana 4</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de ampliación y diseño. Semana 4</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de ampliación y diseño. Semana 4</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljj-3mrc04qki</odePageId>
+      <odeBlockId>block-1778790100008-mrhy9hazh</odeBlockId>
+      <blockName>DISEÑAMOS NUESTRA GUÍA INTERACTIVA. 2 SESIONES.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljj-3mrc04qki</odePageId>
+          <odeBlockId>block-1778790100008-mrhy9hazh</odeBlockId>
+          <odeIdeviceId>idevice-1778790100005-4x6noqstf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kv1WOlzxdJE?si=fge6c3WFWeRp96WP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/rk_m6NY3s1o?si=9RhHHOQauTdvmVQP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+<p><strong><span style="color: #e67e23;">Sesión 1:Taller de Canva. Aprendemos a organizar la información de Castala: título, fotos de los animales/plantas y consejos para no ensuciar el parque.</span></strong><br /><strong><span style="color: #e67e23;">Sesión 2: Finalización de la infografía y creación del Código QR. Cada equipo genera su código que lleva a su trabajo digital.</span></strong></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778790100005-4x6noqstf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube-nocookie.com/embed/kv1WOlzxdJE?si=fge6c3WFWeRp96WP\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe><iframe width=\"560\" height=\"315\" src=\"https://www.youtube-nocookie.com/embed/rk_m6NY3s1o?si=9RhHHOQauTdvmVQP\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><strong><span style=\"color: #e67e23;\">Sesión 1:Taller de Canva. Aprendemos a organizar la información de Castala: título, fotos de los animales/plantas y consejos para no ensuciar el parque.</span></strong><br /><strong><span style=\"color: #e67e23;\">Sesión 2: Finalización de la infografía y creación del Código QR. Cada equipo genera su código que lleva a su trabajo digital.</span></strong></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljj-xpiokkooa</odePageId>
+  <odeParentPageId>page-mpbnrlji-j760qejxw</odeParentPageId>
+  <pageName>Actividades de conclusión y difusión. Semana 5.</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de conclusión y difusión. Semana 5.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades de conclusión y difusión. Semana 5.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljj-xpiokkooa</odePageId>
+      <odeBlockId>block-1778790833211-tc6182fao</odeBlockId>
+      <blockName>¡Ecomensajeros en acción!.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljj-xpiokkooa</odePageId>
+          <odeBlockId>block-1778790833211-tc6182fao</odeBlockId>
+          <odeIdeviceId>idevice-1778790833208-1yply3iyn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><span style="color: #e67e23;">En esta actividad, el alumnado recapitulará todas las actividades hechas anteriormente a través de una asamblea de evaluación. Cada grupo presenta su infografía.</span></strong><br /><strong><span style="color: #e67e23;">Tarea final: Preparación del cartel con el código QR para el centro. Se planifica la visita a Castala para vivenciar su guía interactiva y comprobar los puntos investigados.</span></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778790833208-1yply3iyn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><span style=\"color: #e67e23;\">En esta actividad, el alumnado recapitulará todas las actividades hechas anteriormente a través de una asamblea de evaluación. Cada grupo presenta su infografía.</span></strong><br /><strong><span style=\"color: #e67e23;\">Tarea final: Preparación del cartel con el código QR para el centro. Se planifica la visita a Castala para vivenciar su guía interactiva y comprobar los puntos investigados.</span></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljk-r47bqhj0h</odePageId>
+  <odeParentPageId>page-mpbnrljf-ais2m2ddy</odeParentPageId>
+  <pageName>EVALUACIÓN</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljk-r47bqhj0h</odePageId>
+      <odeBlockId>block-1778791678000-pl90e0bll</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljk-r47bqhj0h</odePageId>
+          <odeBlockId>block-1778791678000-pl90e0bll</odeBlockId>
+          <odeIdeviceId>idevice-1778791677991-zsk6snzqv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #e67e23;">Nuestra <span style="color: #169179;"><strong>evaluación </strong></span>no solo mide el resultado final, sino que sirve de brújula para mejorar durante el proceso. </span></p>
+<p><span style="color: #e67e23;">La evaluación en la etapa de primaria se caracteriza por ser global, continua y formativa.</span></p>
+<p><span style="color: #e67e23;">Unas de las principales técnicas de evaluación es la observación directa y sistemática.</span></p>
+<p><span style="color: #e67e23;">En todo momento, el proceso de evaluación está encaminado a mejorar el proceso de enseñanza y aprendizaje.</span></p>
+<p><span style="color: #e67e23;">A continuación adjunto el enlace, para ver el documento donde recojo los instrumento de evaluación para el producto final.</span></p>
+<p><iframe width="150%" height="600" src="{{context_path}}/content/resources/INSTRUMENTOS DE EVALUACIÓN SdA Ecomensajeros Andaluces.pdf"></iframe></p>
+<p><br /> </p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778791677991-zsk6snzqv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #e67e23;\">Nuestra <span style=\"color: #169179;\"><strong>evaluación </strong></span>no solo mide el resultado final, sino que sirve de brújula para mejorar durante el proceso. </span></p>\n<p><span style=\"color: #e67e23;\">La evaluación en la etapa de primaria se caracteriza por ser global, continua y formativa.</span></p>\n<p><span style=\"color: #e67e23;\">Unas de las principales técnicas de evaluación es la observación directa y sistemática.</span></p>\n<p><span style=\"color: #e67e23;\">En todo momento, el proceso de evaluación está encaminado a mejorar el proceso de enseñanza y aprendizaje.</span></p>\n<p><span style=\"color: #e67e23;\">A continuación adjunto el enlace, para ver el documento donde recojo los instrumento de evaluación para el producto final.</span></p>\n<p><iframe width=\"150%\" height=\"600\" src=\"{{context_path}}/content/resources/INSTRUMENTOS DE EVALUACIÓN SdA Ecomensajeros Andaluces.pdf\"></iframe></p>\n<p><br /> </p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljk-i5pq45xqn</odePageId>
+  <odeParentPageId>page-mpbnrljf-ais2m2ddy</odeParentPageId>
+  <pageName>INFORMACIÓN A LA FAMILIA</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INFORMACIÓN A LA FAMILIA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INFORMACIÓN A LA FAMILIA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljk-i5pq45xqn</odePageId>
+      <odeBlockId>block-1778791924106-u8sj7vr8j</odeBlockId>
+      <blockName>IMPORTANCIA DE PROTEGER LOS DATOS PERSONALES.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljk-i5pq45xqn</odePageId>
+          <odeBlockId>block-1778791924106-u8sj7vr8j</odeBlockId>
+          <odeIdeviceId>idevice-1778791924099-d7tyvyw7a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #e67e23;">Compartiremos con <span style="color: #169179;"><strong>las familias</strong></span> una <strong><span style="color: #169179;">infografía </span></strong>donde le recordaremos la importancia de proteger los datos personales y foros de los niños/as.</span></p>
+<p><span style="color: #e67e23;">A continuación adjunto enlace de la infografía:</span></p>
+<p><iframe width="150%" height="600" src="{{context_path}}/content/resources/ecomensajero-seguro.pdf"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778791924099-d7tyvyw7a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #e67e23;\">Compartiremos con <span style=\"color: #169179;\"><strong>las familias</strong></span> una <strong><span style=\"color: #169179;\">infografía </span></strong>donde le recordaremos la importancia de proteger los datos personales y foros de los niños/as.</span></p>\n<p><span style=\"color: #e67e23;\">A continuación adjunto enlace de la infografía:</span></p>\n<p><iframe width=\"150%\" height=\"600\" src=\"{{context_path}}/content/resources/ecomensajero-seguro.pdf\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpbnrljk-6mi0jdiqz</odePageId>
+  <odeParentPageId>page-mpbnrljf-ais2m2ddy</odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbnrljk-6mi0jdiqz</odePageId>
+      <odeBlockId>block-1778792243458-f89n3nnod</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbnrljk-6mi0jdiqz</odePageId>
+          <odeBlockId>block-1778792243458-f89n3nnod</odeBlockId>
+          <odeIdeviceId>idevice-1778792243456-5w4kqlak3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 99.9355%;">
+<tbody>
+<tr>
+<td style="width: 49.9798%;"><strong><span style="color: #3598db;">AUTORA</span></strong></td>
+<td style="width: 49.9798%;"><strong><span style="color: #c2e0f4;">MARÍA JOSÉ CRUZ HERRERA.</span></strong></td>
+</tr>
+<tr>
+<td style="width: 49.9798%;"><span style="color: #c2e0f4;"><strong>DESCRIPCIÓN</strong></span></td>
+<td style="width: 49.9798%;">
+<p><strong><span style="color: #c2e0f4;">Esta Situación de Aprendizaje está dirigida al alumnado de 4º de Educación Primaria y ha sido diseñada para trabajar de forma globalizada, lúdica y participativa todos los secretos del Parque Periurbano de Castala.</span></strong></p>
+<p><strong><span style="color: #c2e0f4;"><strong>A través de una met</strong>odología activa, nuestros Ecomensajeros explorarán a fondo la riqueza de este entorno de Berja: desde la ubicación geográfica a los pies de la Sierra de Gádor, hasta la singularidad de su fauna y flora autóctona (como sus pinos centenarios y el agua de la Fuente del Oro).</span></strong></p>
+<p><strong><span style="color: #c2e0f4;">El objetivo principal es que los niños y niñas aprendan investigando su ecosistema más cercano, fomentando en todo momento la valoración y el cuidado de nuestro patrimonio natural. Mediante el uso de herramientas digitales y la creación de una guía interactiva, transformaremos el aprendizaje en una aventura de protección medioambiental que conecta el aula con el corazón verde de nuestra localidad.</span></strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.9798%;"><strong><span style="color: #c2e0f4;">LICENCIA DE USO</span></strong></td>
+<td style="width: 49.9798%;"><span style="color: #c2e0f4;"><strong>Licencia Creative Commons Reconocimiento Compartir igual 4.0</strong></span></td>
+</tr>
+</tbody>
+</table>
+<p>Descargar archivo fuente. elp</p>
+<p><a href="https://drive.google.com/file/d/18MsjuqVvlmn8gkj1CXSjqidnTD6vs1s8/view?usp=sharing" title="">https://drive.google.com/file/d/18MsjuqVvlmn8gkj1CXSjqidnTD6vs1s8/view?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778792243456-5w4kqlak3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 99.9355%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9798%;\"><strong><span style=\"color: #3598db;\">AUTORA</span></strong></td>\n<td style=\"width: 49.9798%;\"><strong><span style=\"color: #c2e0f4;\">MARÍA JOSÉ CRUZ HERRERA.</span></strong></td>\n</tr>\n<tr>\n<td style=\"width: 49.9798%;\"><span style=\"color: #c2e0f4;\"><strong>DESCRIPCIÓN</strong></span></td>\n<td style=\"width: 49.9798%;\">\n<p><strong><span style=\"color: #c2e0f4;\">Esta Situación de Aprendizaje está dirigida al alumnado de 4º de Educación Primaria y ha sido diseñada para trabajar de forma globalizada, lúdica y participativa todos los secretos del Parque Periurbano de Castala.</span></strong></p>\n<p><strong><span style=\"color: #c2e0f4;\"><strong>A través de una met</strong>odología activa, nuestros Ecomensajeros explorarán a fondo la riqueza de este entorno de Berja: desde la ubicación geográfica a los pies de la Sierra de Gádor, hasta la singularidad de su fauna y flora autóctona (como sus pinos centenarios y el agua de la Fuente del Oro).</span></strong></p>\n<p><strong><span style=\"color: #c2e0f4;\">El objetivo principal es que los niños y niñas aprendan investigando su ecosistema más cercano, fomentando en todo momento la valoración y el cuidado de nuestro patrimonio natural. Mediante el uso de herramientas digitales y la creación de una guía interactiva, transformaremos el aprendizaje en una aventura de protección medioambiental que conecta el aula con el corazón verde de nuestra localidad.</span></strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 49.9798%;\"><strong><span style=\"color: #c2e0f4;\">LICENCIA DE USO</span></strong></td>\n<td style=\"width: 49.9798%;\"><span style=\"color: #c2e0f4;\"><strong>Licencia Creative Commons Reconocimiento Compartir igual 4.0</strong></span></td>\n</tr>\n</tbody>\n</table>\n<p>Descargar archivo fuente. elp</p>\n<p><a href=\"https://drive.google.com/file/d/18MsjuqVvlmn8gkj1CXSjqidnTD6vs1s8/view?usp=sharing\" title=\"\">https://drive.google.com/file/d/18MsjuqVvlmn8gkj1CXSjqidnTD6vs1s8/view?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
